@@ -1,0 +1,36 @@
+:root {
+  --renk1: #f9f3ef;
+  --renk2: #1b3c53;
+  --renk3: #456882;
+}
+.btn {
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  padding: 7px 15px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  transition-duration: 0.2s;
+}
+.btn-primary {
+  background-color: var(--renk2);
+  color: var(--renk1);
+  border: 2px solid var(--renk2);
+}
+.btn-outline-primary {
+  background-color: var(--renk1);
+  color: var(--renk2);
+  border: 2px solid var(--renk1);
+}
+
+.btn-primary:hover {
+  background-color: #ded3c4;
+  color: #555879;
+  border: 2px solid #ded3c4;
+}
+.btn-outline-primary:hover {
+  background-color: #555879;
+  color: #ded3c4;
+  border: 2px solid #555879;
+}
